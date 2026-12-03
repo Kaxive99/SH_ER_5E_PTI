@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NotatkiMobilne.MainPage"
+             Title="Moje notatki">
+
+    <VerticalStackLayout Spacing="15" Padding="20">
+
+        <Label Text="Moje notatki"
+               FontSize="28"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               Margin="0,10,0,10" />
+
+        <HorizontalStackLayout Spacing="10" HorizontalOptions="Fill">
+            <Entry x:Name="WprowadzNotatkeEntry"
+                   Placeholder="Nowy element"
+                   FontSize="16"
+                   HorizontalOptions="FillAndExpand"
+                   VerticalOptions="Center" />
+
+            <Button x:Name="DodajBtn"
+                    Text="DODAJ"
+                    BackgroundColor="#DC143C"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    Clicked="OnDodajClicked"
+                    VerticalOptions="Center" />
+        </HorizontalStackLayout>
+
+        <ListView x:Name="NotatkiListView"
+                  SeparatorColor="#DC143C"
+                  SeparatorVisibility="Default"
+                  VerticalOptions="FillAndExpand"
+                  Margin="0,10,0,0">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <TextCell Text="{Binding .}" />
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+    </VerticalStackLayout>
+
+</ContentPage>
