@@ -1,9 +1,0 @@
-.vs/
-bin/
-obj/
-Debug/
-Release/
-*.pdb
-*.user
-*.suo
-.DS_Store
